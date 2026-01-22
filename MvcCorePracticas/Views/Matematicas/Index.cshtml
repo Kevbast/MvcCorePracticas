@@ -1,0 +1,15 @@
+﻿<h1>Menú Informacion</h1>
+<ul>
+    <li>
+        @* para el get de los datos necesitamos action link *@
+        @Html.ActionLink("Vista Controlador Get CON", "VistaSumarNumerosGet","Matematicas",
+        new { num1=22,num2=33 })
+    </li>
+    <li>
+        <a asp-controller="Matematicas" asp-action="VistaSumarNumerosPost">Controlador-->Vista SumarNumerosPOST</a>
+    </li>
+    <li>
+        <a asp-controller="Matematicas" asp-action="ConjeturaCollatzPost">CollatzT</a>
+    </li>
+
+</ul>
