@@ -1,0 +1,55 @@
+﻿@Model list<int>
+
+<h1 style="color:blue">
+    Tabla de Multiplicar Post
+</h1>
+
+<form method="post">
+    <label>Num1:</label>
+    <input type="number" name="num" class="form-control" />
+
+    <button class="btn btn-danger">
+        Enviar Datos
+    </button>
+
+</form>
+
+<h1 style="color:blueviolet">
+    @ViewData["RESULTADO"]
+</h1>
+
+@* @if (Model != null)
+{
+    <ul>
+        @foreach (int num in Model)
+        {
+            <li>@num</li>
+        }
+    </ul>
+} *@
+<table>
+    <thead>
+            <tr>
+                <th>Operacion</th>
+                <th>Resultado</th>
+            </tr>
+    </thead>
+        
+<tbody>
+    @if (Model != null)
+        {
+      @foreach(Tabla t in Model){
+    <tr>       
+            <td>
+                @t.Operacion
+            </td>
+            <td>
+                @t.Resultado
+            </td>           
+    </tr>
+        }
+       
+    }
+</tbody>
+
+</table>
